@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Management System - Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="modal" id="notificationModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalMessage"></div>
+        </div>
+    </div>
+    
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <h1>Bank Management System</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="create-account/account.html"><i class="fas fa-user-plus"></i> Create Account</a></li>
+                    <li><a href="deposit/deposit.html"><i class="fas fa-money-bill-wave"></i> Deposit</a></li>
+                    <li><a href="withdraw/withdraw.html"><i class="fas fa-hand-holding-usd"></i> Withdraw</a></li>
+                    <li><a href="transfer/transfer.html"><i class="fas fa-exchange-alt"></i> Transfer</a></li>
+                    <li><a href="accounts.html"><i class="fas fa-list"></i> View Accounts</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <h2>Welcome to Our Bank</h2>
+                <p>Your trusted partner for all banking needs</p>
+                <div class="cta-buttons">
+                    <a href="create-account/account.html" class="btn btn-primary">Open New Account</a>
+                    <a href="accounts.html" class="btn btn-secondary">View Accounts</a>
+                </div>
+            </section>
+
+            <section class="features">
+                <div class="feature-card">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>Create Account</h3>
+                    <p>Open a new account with just a few clicks</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Deposit Funds</h3>
+                    <p>Add money to your account anytime</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Withdraw Funds</h3>
+                    <p>Access your money when you need it</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Transfer Money</h3>
+                    <p>Send money to other accounts securely</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Bank Management System. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
